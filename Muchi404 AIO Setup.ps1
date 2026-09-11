@@ -1,21 +1,21 @@
 Function Run-MuchiDebloat {
-    Start-Process powershell -ArgumentList "iwr -useb 'muchi.online/debloat' | iex"
+    Start-Process powershell -ArgumentList "iwr -useb 'muchi404.online/debloat' | iex"
 }
 
 Function Run-MuchiAIO {
-    Start-Process powershell -ArgumentList "iwr -useb 'muchi.online/aio' | iex"
+    Start-Process powershell -ArgumentList "iwr -useb 'muchi404.online/aio' | iex"
 }
 
 Function Run-MuchiRedists {
-    Start-Process powershell -ArgumentList "iwr -useb 'muchi.online/redists' | iex"
+    Start-Process powershell -ArgumentList "iwr -useb 'muchi404.online/redists' | iex"
 }
 
 Function Run-MuchiExtras {
-    Start-Process powershell -ArgumentList "iwr -useb 'muchi.online/extras' | iex"
+    Start-Process powershell -ArgumentList "iwr -useb 'muchi404.online/extras' | iex"
 }
 
 Function Run-MuchiExe {
-    Start-Process powershell -ArgumentList "iwr -useb 'muchi.online/exe' | iex"
+    Start-Process powershell -ArgumentList "iwr -useb 'muchi404.online/exe' | iex"
 }
 
 Function Install-Apps {
