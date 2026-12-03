@@ -48,7 +48,7 @@ $sections = @(
        Tools = @(
         @{ Name = 'PCGR AIO Redists Installer'; Desc = 'All-in-one installer for the runtimes and redistributables games rely on.'; Cmd = "irm '${base}redists.ps1' | iex" }
         @{ Name = 'SpotX (Spotify Adblocker)';  Desc = 'Patch the Spotify desktop app to block ads. Recommended version: spotify-1-2-92-148-g882cc571'; ExtraLabel = 'Get Spotify'; ExtraTip = 'Open the download page for the recommended older Spotify version'; ExtraUrl = 'https://spotify.en.uptodown.com/windows/download/1180288646';                                Cmd = "irm '${base}SpotBlocker.ps1' | iex" }
-        @{ Name = 'Apex Legends Potato GFX';      Desc = 'Potato GFX for low end computers. Better FPS & Less latency.'; Cmd = "irm '${base}apex.ps1' | iex" }
+        @{ Name = 'Apex Legends Potato GFX';      Desc = 'Potato GFX for low end computers. Better FPS & Less latency.'; Cmd = "irm '${base}apex.ps1' | iex"; Hidden = $true }
     )}
 )
 
